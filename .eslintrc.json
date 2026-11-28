@@ -53,6 +53,20 @@
             }
         ]
     },
+    "overrides": [
+        {
+            "files": ["tgbot_sdk/**/*.ts"],
+            "rules": {
+                "@typescript-eslint/explicit-member-accessibility": [
+                    "warn",
+                    {
+                        "accessibility": "off",
+                        "overrides": { "methods": "explicit" }
+                    }
+                ]
+            }
+        }
+    ],
     "settings": {
         "react": {
             "version": "19"
