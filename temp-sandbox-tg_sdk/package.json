@@ -1,0 +1,9 @@
+{
+    "name": "@forge/temp-sandbox-tg_sdk",
+    "version": "0.0.0",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "run": "node --env-file=.env index.ts"
+    }
+}

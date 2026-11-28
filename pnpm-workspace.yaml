@@ -5,3 +5,8 @@ packages:
     - "!apps/gwd-capture-cli"
     - "!apps/ncottage-legacy-data"
     - "packages/*"
+    - "temp-sandbox-tg_sdk"
+    - "tgbot_sdk"
+
+onlyBuiltDependencies:
+    - "better-sqlite3"

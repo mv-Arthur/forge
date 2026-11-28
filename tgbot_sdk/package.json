@@ -1,0 +1,12 @@
+{
+    "name": "@forge/tgbot_sdk",
+    "version": "0.0.0",
+    "private": true,
+    "type": "module",
+    "devDependencies": {
+        "typescript": "^5.9.3"
+    },
+    "dependencies": {
+        "@mtcute/node": "^0.32.8"
+    }
+}
