@@ -1,4 +1,5 @@
 packages:
+    - "agent/sdk"
     - "apps/*"
     - "!apps/preview"
     - "!apps/gwd-capture-cli"
